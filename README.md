@@ -34,7 +34,7 @@
   <tr>
     <td align="right"><code>&nbsp;BUILDING</code></td>
     <td>&nbsp;→&nbsp;</td>
-    <td>CareerSphere (in development)</td>
+    <td>Multi-Tenant AI Platform · SentinelAI (in development)</td>
   </tr>
   <tr>
     <td align="right"><code>&nbsp;&nbsp;SOLVING</code></td>
@@ -64,39 +64,29 @@
 <!-- ROW 1 -->
 <tr style="border:0 !important;">
 <td width="46%" valign="top" align="center" style="border:0 !important;">
-<h3>01 / CareerSphere</h3>
+<h3>01 / <a href="https://github.com/harshkumary07-cmd/Multi-Tenant-AI-Platform">Multi-Tenant AI Platform</a></h3>
 </td>
 
 <td width="8%" style="border:0 !important;"></td>
 
 <td width="46%" valign="top" align="center" style="border:0 !important;">
-<h3>02 / <a href="https://github.com/harshkumary07-cmd/Multi-Tenant-AI-Platform">Multi-Tenant AI Platform</a></h3>
+<h3>02 / SentinelAI (in development)</h3>
 </td>
 </tr>
 
 <tr style="border:0 !important;">
-<td width="46%" valign="top" align="center" style="border:0 !important;">
-AI-powered placement intelligence platform in development, aiming to transform resumes, skills, and industry requirements into personalized career intelligence — from skill-gap discovery and prioritization to actionable learning roadmaps and opportunity matching.
-</td>
-
-<td width="8%" style="border:0 !important;"></td>
-
 <td width="46%" valign="top" align="center" style="border:0 !important;">
 Production-oriented AI platform exploring multi-user data isolation, RAG pipelines, intelligent agent routing, vector retrieval, caching, and scalable API architecture.
 </td>
-</tr>
-
-<tr style="border:0 !important;">
-<td width="46%" valign="top" align="center" style="border:0 !important;">
-<code>Next.js</code>
-<code>React</code>
-<code>TypeScript</code>
-<code>Python</code>
-<code>AI/ML</code>
-</td>
 
 <td width="8%" style="border:0 !important;"></td>
 
+<td width="46%" valign="top" align="center" style="border:0 !important;">
+Intelligent observability platform in development, focused on system telemetry, anomaly detection, incident correlation, and root-cause analysis through measurable engineering experiments.
+</td>
+</tr>
+
+<tr style="border:0 !important;">
 <td width="46%" valign="top" align="center" style="border:0 !important;">
 <code>Python</code>
 <code>FastAPI</code>
@@ -105,60 +95,31 @@ Production-oriented AI platform exploring multi-user data isolation, RAG pipelin
 <code>Redis</code>
 <code>Docker</code>
 </td>
-</tr>
-
-<tr style="border:0 !important;">
-<td width="46%" valign="top" align="center" style="border:0 !important;">
-<b>PIPELINE</b>
-</td>
 
 <td width="8%" style="border:0 !important;"></td>
 
+<td width="46%" valign="top" align="center" style="border:0 !important;">
+<code>Python</code>
+<code>ML</code>
+<code>Telemetry</code>
+<code>Observability</code>
+<code>Systems</code>
+</td>
+</tr>
+
+<tr style="border:0 !important;">
 <td width="46%" valign="top" align="center" style="border:0 !important;">
 <b>ARCHITECTURE</b>
 </td>
+
+<td width="8%" style="border:0 !important;"></td>
+
+<td width="46%" valign="top" align="center" style="border:0 !important;">
+<b>PROPOSED PIPELINE</b>
+</td>
 </tr>
 
 <tr style="border:0 !important;">
-
-<td
-width="46%"
-height="560"
-bgcolor="#1B1D24"
-align="center"
-valign="middle"
-style="border:0 !important;"
->
-
-<kbd>&nbsp;&nbsp;&nbsp;Candidate Profile&nbsp;&nbsp;&nbsp;</kbd>
-<br>
-<b>↓</b>
-<br>
-<kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Talent DNA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
-<br>
-<b>↓</b>
-<br>
-<kbd>&nbsp;Industry Intelligence&nbsp;</kbd>
-<br>
-<b>↓</b>
-<br>
-<kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Skill Gap&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
-<br>
-<b>↓</b>
-<br>
-<kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
-<br>
-<b>↓</b>
-<br>
-<kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Roadmap&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
-<br>
-<b>↓</b>
-<br>
-<kbd>&nbsp;Opportunity Matching&nbsp;&nbsp;</kbd>
-
-</td>
-
-<td width="8%" style="border:0 !important;"></td>
 
 <td
 width="46%"
@@ -191,7 +152,7 @@ style="border:0 !important;"
 <br>
 <kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;AI Agent&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
 <br>
-↙&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↘
+&#8601;&#65038;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&#8600;&#65038;
 <br>
 <kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Direct&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>&nbsp;&nbsp;&nbsp;<kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieve&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
 <br>
@@ -205,73 +166,7 @@ style="border:0 !important;"
 
 </td>
 
-</tr>
-
-<!-- ROW 2 -->
-<tr style="border:0 !important;">
-
-<td width="46%" valign="top" align="center" style="border:0 !important;">
-<h3>03 / <a href="https://github.com/harshkumary07-cmd/Algovista">AlgoVista</a></h3>
-</td>
-
 <td width="8%" style="border:0 !important;"></td>
-
-<td width="46%" valign="top" align="center" style="border:0 !important;">
-<h3>04 / <a href="https://github.com/harshkumary07-cmd/bank-statement-intelligence-platform">Bank Statement Intelligence</a></h3>
-</td>
-
-</tr>
-
-<tr style="border:0 !important;">
-
-<td width="46%" valign="top" align="center" style="border:0 !important;">
-Interactive DSA practice and analytical platform designed to make algorithm learning measurable through problem solving, performance analysis, and structured progress tracking.
-</td>
-
-<td width="8%" style="border:0 !important;"></td>
-
-<td width="46%" valign="top" align="center" style="border:0 !important;">
-Document intelligence pipeline that converts unstructured bank-statement PDFs into structured transaction data through automated extraction, parsing, and validation.
-</td>
-
-</tr>
-
-<tr style="border:0 !important;">
-
-<td width="46%" valign="top" align="center" style="border:0 !important;">
-<code>DSA</code>
-<code>C++</code>
-<code>Algorithms</code>
-<code>Analytics</code>
-</td>
-
-<td width="8%" style="border:0 !important;"></td>
-
-<td width="46%" valign="top" align="center" style="border:0 !important;">
-<code>Python</code>
-<code>PDF</code>
-<code>LLM</code>
-<code>JSON</code>
-<code>Validation</code>
-</td>
-
-</tr>
-
-<tr style="border:0 !important;">
-
-<td width="46%" valign="top" align="center" style="border:0 !important;">
-<b>FOCUS</b>
-</td>
-
-<td width="8%" style="border:0 !important;"></td>
-
-<td width="46%" valign="top" align="center" style="border:0 !important;">
-<b>PIPELINE</b>
-</td>
-
-</tr>
-
-<tr style="border:0 !important;">
 
 <td
 width="46%"
@@ -282,27 +177,101 @@ valign="middle"
 style="border:0 !important;"
 >
 
-<kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Problem&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
+<kbd>&nbsp;&nbsp;&nbsp;&nbsp;System Telemetry&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
 <br>
 <b>↓</b>
 <br>
-<kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Understand&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
+<kbd>&nbsp;&nbsp;&nbsp;&nbsp;Data Collection&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
 <br>
 <b>↓</b>
 <br>
-<kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Implement&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
+<kbd>&nbsp;&nbsp;&nbsp;Feature Extraction&nbsp;&nbsp;&nbsp;</kbd>
 <br>
 <b>↓</b>
 <br>
-<kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Analyze&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
+<kbd>&nbsp;&nbsp;&nbsp;Anomaly Detection&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
 <br>
 <b>↓</b>
 <br>
-<kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Improve&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
+<kbd>&nbsp;&nbsp;&nbsp;Event Correlation&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
+<br>
+<b>↓</b>
+<br>
+<kbd>&nbsp;&nbsp;&nbsp;Incident Analysis&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
+<br>
+<b>↓</b>
+<br>
+<kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Root Cause&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
 
 </td>
 
+</tr>
+
+<!-- ROW 2 -->
+<tr style="border:0 !important;">
+
+<td width="46%" valign="top" align="center" style="border:0 !important;">
+<h3>03 / <a href="https://github.com/harshkumary07-cmd/bank-statement-intelligence-platform">Bank Statement Intelligence</a></h3>
+</td>
+
 <td width="8%" style="border:0 !important;"></td>
+
+<td width="46%" valign="top" align="center" style="border:0 !important;">
+<h3>04 / <a href="https://github.com/harshkumary07-cmd/Algovista">AlgoVista</a></h3>
+</td>
+
+</tr>
+
+<tr style="border:0 !important;">
+
+<td width="46%" valign="top" align="center" style="border:0 !important;">
+Document intelligence pipeline that converts unstructured bank-statement PDFs into structured transaction data through automated extraction, parsing, and validation.
+</td>
+
+<td width="8%" style="border:0 !important;"></td>
+
+<td width="46%" valign="top" align="center" style="border:0 !important;">
+Interactive DSA practice and analytical platform designed to make algorithm learning measurable through problem solving, performance analysis, and structured progress tracking.
+</td>
+
+</tr>
+
+<tr style="border:0 !important;">
+
+<td width="46%" valign="top" align="center" style="border:0 !important;">
+<code>Python</code>
+<code>PDF</code>
+<code>LLM</code>
+<code>JSON</code>
+<code>Validation</code>
+</td>
+
+<td width="8%" style="border:0 !important;"></td>
+
+<td width="46%" valign="top" align="center" style="border:0 !important;">
+<code>DSA</code>
+<code>C++</code>
+<code>Algorithms</code>
+<code>Analytics</code>
+</td>
+
+</tr>
+
+<tr style="border:0 !important;">
+
+<td width="46%" valign="top" align="center" style="border:0 !important;">
+<b>PIPELINE</b>
+</td>
+
+<td width="8%" style="border:0 !important;"></td>
+
+<td width="46%" valign="top" align="center" style="border:0 !important;">
+<b>FOCUS</b>
+</td>
+
+</tr>
+
+<tr style="border:0 !important;">
 
 <td
 width="46%"
@@ -337,15 +306,40 @@ style="border:0 !important;"
 
 </td>
 
+<td width="8%" style="border:0 !important;"></td>
+
+<td
+width="46%"
+height="560"
+bgcolor="#1B1D24"
+align="center"
+valign="middle"
+style="border:0 !important;"
+>
+
+<kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Problem&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
+<br>
+<b>↓</b>
+<br>
+<kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Understand&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
+<br>
+<b>↓</b>
+<br>
+<kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Implement&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
+<br>
+<b>↓</b>
+<br>
+<kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Analyze&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
+<br>
+<b>↓</b>
+<br>
+<kbd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Improve&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd>
+
+</td>
+
 </tr>
 
 </table>
-
-<p align="center">
-  <a href="https://github.com/harshkumary07-cmd/bhoomiai-land-record-verification"><b>BhoomiAI — Land Record Verification</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/harshkumary07-cmd/bank-statement-pdf-to-json"><b>Bank Statement PDF to JSON</b></a>
-</p>
 
 <h2 align="center">04 // AI ENGINEERING STACK</h2>
 <p align="center">
@@ -442,7 +436,7 @@ style="border:0 !important;"
     </td>
     <td align="center">
       02<br>
-      <b>Ship CareerSphere</b><br>
+      <b>Build Reliable AI Systems</b><br>
       from idea to product
     </td>
     <td align="center">
